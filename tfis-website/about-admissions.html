@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions Guide & School Fees | The First International School</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <style>
+        /* --- Navy Gradient Hero Banner (Matches All Inner Pages) --- */
+        .admissions-hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 60px 24px 72px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .admissions-hero-inner {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .admissions-hero h1 {
+            color: #ffffff;
+            font-size: clamp(2rem, 4vw, 2.75rem);
+            font-weight: 800;
+            margin: 0 0 12px;
+        }
+
+        .admissions-hero p {
+            color: #cbd5e1;
+            font-size: 1.05rem;
+            max-width: 650px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Unified Table Components */
+        .fee-table-container {
+            width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            margin-top: 25px;
+            margin-bottom: 35px;
+            border: 1px solid var(--border-line, #cbd2e6);
+            border-radius: 6px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+        }
+
+        .fee-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14.5px;
+            text-align: left;
+            min-width: 600px;
+        }
+
+        .fee-table th {
+            background-color: var(--primary-blue, #1c226b);
+            color: #ffffff;
+            padding: 14px 18px;
+            font-weight: 700;
+        }
+
+        .fee-table td {
+            padding: 14px 18px;
+            border-bottom: 1px solid var(--border-line, #cbd2e6);
+            color: #444444;
+        }
+
+        .fee-table tr:nth-child(even) { background-color: #f8fafc; }
+        .fee-level { font-weight: 700; color: var(--primary-blue, #1c226b); }
+        .fee-price { font-weight: 700; color: var(--accent-red, #b81d24); text-align: right; }
+
+        /* Highlight box for registration notes */
+        .note-callout {
+            background-color: #f4f7fc;
+            border-left: 4px solid var(--accent-gold, #f2c230);
+            padding: 15px 20px;
+            border-radius: 0 6px 6px 0;
+            margin-bottom: 30px;
+            font-size: 14.5px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. UPPER BRAND BRANDING HEADER -->
+    <div class="brand-header">
+        <div class="logo-area">
+            <a href="index.html">
+                <img src="images/logo-full.png" alt="The First International School">
+            </a>
+        </div>
+        <div class="motto-ribbon">
+            <span class="motto-word">Genuine</span>
+            <span class="motto-divider">&middot;</span>
+            <span class="motto-word">Grit</span>
+            <span class="motto-divider">&middot;</span>
+            <span class="motto-word">Gratitude</span>
+        </div>
+    </div>
+
+    <!-- 2. CENTRAL NAVIGATION NAVBAR -->
+    <nav class="main-navbar">
+        <div class="nav-container">
+            <input type="checkbox" id="menu-toggle-checkbox" class="menu-checkbox-input">
+            <label for="menu-toggle-checkbox" class="hamburger-toggle-btn">&#9776; Menu</label>
+            
+            <div class="nav-menu-wrapper">
+                <label for="menu-toggle-checkbox" class="menu-close-btn">&times;</label>
+                <a href="index.html" class="nav-item">Home</a>
+                <div class="dropdown" tabindex="0">
+                    <a href="javascript:void(0);" class="nav-item dropbtn active">About ▾</a>
+                    <div class="dropdown-content">
+                        <a href="about-head-message.html">Head of School's Message</a>
+                        <a href="about-founder-message.html">Founder and CEO's Message</a>
+                        <a href="about-philosophy.html">ESLRs and Philosophy</a>
+                        <a href="about-history.html">History</a>
+                        <a href="about-admissions.html">Admissions</a>
+                    </div>
+                </div>
+                <div class="dropdown" tabindex="0">
+                    <a href="javascript:void(0);" class="nav-item dropbtn">Academics ▾</a>
+                    <div class="dropdown-content">
+                        <a href="academics-preschool.html">Preschool (Nursery - KG)</a>
+                        <a href="academics-elementary.html">Grade 1 - 8 Core Education</a>
+                        <a href="academics-electives.html">Electives Program</a>
+                        <a href="academics-extensions.html">IGCSE & GED Certification</a>
+                    </div>
+                </div>
+                <!-- Fixed Dropdown 3: Activities -->
+                <div class="dropdown" tabindex="0">
+                    <a href="javascript:void(0);" class="nav-item dropbtn">Activities ▾</a>
+                    <div class="dropdown-content">
+                        <a href="activities-clubs.html">After School Clubs</a>
+                        <a href="activities-discover-life.html">Discover Life</a>
+                    </div>
+                </div>
+                <a href="facilities.html" class="nav-item">Facilities</a>
+                <a href="community.html" class="nav-item">Community</a>
+                <a href="contact.html" class="nav-item">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 3. INNER PAGE HERO BANNER -->
+    <section class="admissions-hero">
+        <div class="admissions-hero-inner">
+            <h1>Admissions &amp; Tuition Fees</h1>
+            <p>Review our enrollment guidelines, transparent tuition schedules, and scholarship opportunities for incoming scholars at The First International School.</p>
+        </div>
+    </section>
+
+    <!-- 4. TWO-COLUMN SPLIT SIDEBAR NAVIGATION GRID -->
+    <div class="two-column-layout">
+        
+        <aside class="sidebar-nav">
+            <a href="about-head-message.html">Head of School's Message</a>
+            <a href="about-founder-message.html">Founder and CEO's Message</a>
+            <a href="about-philosophy.html">ESLRs and Philosophy</a>
+            <a href="about-history.html">History</a>
+            <a href="about-admissions.html" class="active">Admissions</a>
+        </aside>
+
+        <main class="main-content">
+            <h2>School Fees Schedule (MMK)</h2>
+            <p>Here is our official tuition tier structure for the academic enrollment window, directly reflecting the certified school handbook schedules:</p>
+
+            <div class="fee-table-container">
+                <table class="fee-table">
+                    <thead>
+                        <tr>
+                            <th>Grade Level / Program</th>
+                            <th>Target Age Class</th>
+                            <th style="text-align: right;">Tuition Cost</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td class="fee-level">Nursery</td><td>3 to 4 Years Old</td><td class="fee-price">450,000 MMK</td></tr>
+                        <tr><td class="fee-level">Pre-KG</td><td>4 to 5 Years Old</td><td class="fee-price">450,000 MMK</td></tr>
+                        <tr><td class="fee-level">KG</td><td>5 to 6 Years Old</td><td class="fee-price">450,000 MMK</td></tr>
+                        <tr><td class="fee-level">Grade 1 to Grade 3</td><td>Primary Block</td><td class="fee-price">500,000 MMK</td></tr>
+                        <tr><td class="fee-level">Grade 4 to Grade 6</td><td>Middle School Lower</td><td class="fee-price">550,000 MMK</td></tr>
+                        <tr><td class="fee-level">Grade 7 to Grade 8</td><td>Middle School Upper</td><td class="fee-price">600,000 MMK</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="note-callout">
+                <strong>New Student Enrollment Rule:</strong> One-time Registration Fees are fixed at <strong>100,000 MMK</strong>.
+            </div>
+
+            <h2>Additional Document & Resource Track Costs</h2>
+            <p>Mandatory materials and service fees calculated per academic tier block allocation:</p>
+
+            <div class="fee-table-container">
+                <table class="fee-table">
+                    <thead>
+                        <tr>
+                            <th>Division Category Program</th>
+                            <th>Annual Resource Type</th>
+                            <th style="text-align: right;">Cost Structure</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td class="fee-level" rowspan="2">Pre-School <br> (Nursery to KG)</td>
+                        <td>Document Access Fees</td>
+                        <td class="fee-price">200,000 MMK</td>
+                    </tr>
+                    <tr>
+                        <td>Text Book Fees</td>
+                        <!-- FIXED COMPLETE CELL BLOCK: Stacks your textbook prices beautifully -->
+                        <td class="fee-price" style="text-align: right; vertical-align: middle; padding: 10px 14px; white-space: nowrap;">
+                            <div style="margin-bottom: 4px;">200,000 MMK <small style="font-weight: normal; color: #666;">(Pre-KG)</small></div>
+                            <div style="border-top: 1px dashed #cbd2e6; padding-top: 4px; margin-top: 4px;">300,000 MMK <small style="font-weight: normal; color: #666;">(KG)</small></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="fee-level" rowspan="4">Grade 1 and Above</td>
+                        <td>Annual Maintenance Fees</td>
+                        <td class="fee-price">100,000 MMK</td>
+                    </tr>
+                    <tr>
+                        <td>Document Access Fees</td>
+                        <td class="fee-price">200,000 MMK</td>
+                    </tr>
+                    <tr>
+                        <td>Text Book Allocation Package</td>
+                        <td class="fee-price">600,000 MMK</td>
+                    </tr>
+                    <tr>
+                        <td>Olympiad Mathematics Resources</td>
+                        <td class="fee-price">300,000 MMK</td>
+                    </tr>
+                </tbody>
+                </table>
+            </div>
+
+            <div class="note-callout" style="border-left-color: var(--accent-red);">
+                <strong>Scholarship Program Available:</strong> A **100% Full Scholarship** is automatically awarded to exceptional student tracks who achieve gold medals inside the mathematics competition.
+            </div>
+        </main>
+
+    </div>
+
+    <!-- ==========================================================================
+       6. UNIFORM GLOBAL FOOTER FRAMEWORK (SITE-WIDE ALIGNMENT FIXED)
+       ========================================================================== -->
+    <footer class="global-footer">
+        <div class="footer-grid">
+            
+            <!-- Column 1: Brand Info + Left-Aligned Tight Logo -->
+            <div class="footer-col">
+                <h4>Our School</h4>
+                <p>Providing premium international education options that inspire structural knowledge development, critical analytics, and strong citizenship paths.</p>
+                <div class="footer-logo-badge">
+                    <img src="images/logo-full-white.png" alt="The First International School Logo">
+                </div>
+            </div>
+
+            <!-- Column 2: Navigation Links -->
+            <div class="footer-col">
+                <h4>Quick Explorations</h4>
+                <ul class="footer-links">
+                    <li><a href="about-philosophy.html">Mission & Philosophy</a></li>
+                    <li><a href="about-admissions.html">Admissions Overview</a></li>
+                    <li><a href="facilities.html">Campus Showcases</a></li>
+                    <li><a href="contact.html">Contact Administrative Offices</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Contact Details + Local PNG Social Logos -->
+            <div class="footer-col">
+                <h4>Contact Details</h4>
+                <p>
+                    <strong>Admin Line: </strong>+95 9 755722446 | +95 9 785082418<br>
+                    <strong>Email Address: </strong>thefirstintlschool@gmail.com<br>
+                    <strong>Office Schedule: </strong>Mon - Fri | 8:30 AM - 4:00 PM<br>
+                </p>
+                <div class="footer-social-strip">
+                    <a href="https://www.facebook.com/profile.php?id=100092704806485" target="_blank"><img src="images/facebook.png" alt="Facebook Channel Link"></a>
+                    <a href="https://www.tiktok.com/@thefirstintlschool" target="_blank"><img src="images/tiktok.png" alt="TikTok Channel Link"></a>
+                    <a href="https://www.youtube.com/@TheFirstInternationalSchool" target="_blank"><img src="images/youtube.png" alt="YouTube Channel Link"></a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Absolute Bottom Copyright Ribbon Row -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 The First International School. All Rights Reserved. | <a href="https://www.facebook.com/oggyglu" target="_blank" style="color: var(--accent-gold, #f2c230); text-decoration: none;">@oggyglu</a></p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

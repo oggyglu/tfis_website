@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Facilities | First International School</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        /* --- Facilities-Specific Showcase Layout --- */
+        .facilities-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 5%;
+        }
+
+        /* --- Navy Gradient Hero Banner (Matches Community Page) --- */
+        .tfis-facilities-hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 60px 24px 72px;
+            text-align: center;
+        }
+
+        .tfis-facilities-hero-inner {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .tfis-facilities-hero h1 {
+            color: #ffffff;
+            font-size: clamp(2rem, 4vw, 2.75rem);
+            font-weight: 800;
+            margin: 0 0 12px;
+        }
+
+        .tfis-facilities-hero p {
+            color: #cbd5e1;
+            font-size: 1.05rem;
+            max-width: 650px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .facilities-container {
+            max-width: 1200px;
+            margin: 45px auto 60px;
+            padding: 0 5%;
+        }
+
+        /* Interactive Grid Layout Track */
+        .facilities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        /* Custom Cards for Campus Structures */
+        .facility-card {
+            background: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+            border: 1px solid var(--border-line, #cbd2e6);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .facility-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(28, 34, 107, 0.12);
+        }
+
+        .facility-image-box {
+            height: 220px;
+            background-color: #eff1f9;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* High-quality placeholder visuals optimized for educational categories */
+        .facility-image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .facility-card:hover .facility-image-box img {
+            transform: scale(1.05);
+        }
+
+        .facility-content {
+            padding: 25px;
+        }
+
+        .facility-content h3 {
+            margin: 0 0 12px 0;
+            color: var(--primary-blue, #1c226b);
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .facility-content p {
+            margin: 0;
+            font-size: 14.5px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        /* Specific logo override properties to prevent duplication bugs */
+        .logo-area img {
+            width: auto;
+            object-fit: contain;
+            transform-origin: left center;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Upper Brand Branding Section -->
+    <div class="brand-header">
+        <div class="logo-area">
+            <a href="index.html">
+                <img src="images/logo-full.png" alt="The First International School">
+            </a>
+        </div>
+        <!-- Right Side: Official Institutional Motto Ribbon -->
+        <div class="motto-ribbon">
+            <span class="motto-word">Genuine</span>
+            <span class="motto-divider">&middot;</span>
+            <span class="motto-word">Grit</span>
+            <span class="motto-divider">&middot;</span>
+            <span class="motto-word">Gratitude</span>
+        </div>
+    </div>
+
+    <!-- 2. CENTRAL DROPDOWN NAVIGATION NAVBAR -->
+    <nav class="main-navbar">
+        <div class="nav-container">
+            <!-- Mobile Toggle Mechanism -->
+            <input type="checkbox" id="menu-toggle-checkbox" class="menu-checkbox-input">
+            <label for="menu-toggle-checkbox" class="hamburger-toggle-btn">&#9776; Menu</label>
+            
+            <!-- Unified Menu List Wrapper -->
+            <div class="nav-menu-wrapper">
+                <label for="menu-toggle-checkbox" class="menu-close-btn">&times;</label>
+                
+                <a href="index.html" class="nav-item">Home</a>
+                
+                <!-- Fixed Dropdown 1: About -->
+                <div class="dropdown" tabindex="0">
+                    <a href="javascript:void(0);" class="nav-item dropbtn">About ▾</a>
+                    <div class="dropdown-content">
+                        <a href="about-head-message.html">Head of School's Message</a>
+                        <a href="about-founder-message.html">Founder and CEO's Message</a>
+                        <a href="about-philosophy.html">ESLRs and Philosophy</a>
+                        <a href="about-history.html">History</a>
+                        <a href="about-admissions.html">Admissions</a>
+                    </div>
+                </div>
+
+                <!-- Fixed Dropdown 2: Academics -->
+                <div class="dropdown" tabindex="0">
+                    <a href="javascript:void(0);" class="nav-item dropbtn">Academics ▾</a>
+                    <div class="dropdown-content">
+                        <a href="academics-preschool.html">Preschool (Nursery - KG)</a>
+                        <a href="academics-elementary.html">Grade 1 - 8 Core Education</a>
+                        <a href="academics-electives.html">Electives Program</a>
+                        <a href="academics-extensions.html">IGCSE & GED Certification</a>
+                    </div>
+                </div>
+
+                <!-- Fixed Dropdown 3: Activities -->
+                <div class="dropdown" tabindex="0">
+                    <a href="javascript:void(0);" class="nav-item dropbtn">Activities ▾</a>
+                    <div class="dropdown-content">
+                        <a href="activities-clubs.html">After School Clubs</a>
+                        <a href="activities-discover-life.html">Discover Life</a>
+                    </div>
+                </div>
+
+                <a href="facilities.html" class="nav-item active">Facilities</a>
+                <a href="community.html" class="nav-item">Community</a>
+                <a href="contact.html" class="nav-item">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+        <!-- 3. NAVY GRADIENT HERO BANNER -->
+    <section class="tfis-facilities-hero">
+        <div class="tfis-facilities-hero-inner">
+            <h1>Our Campus Facilities</h1>
+            <p>The First International School balances modern classrooms with comprehensive athletic venues and scientific laboratories to guarantee a world-class environment for student discovery.</p>
+        </div>
+    </section>
+
+    <!-- 4. MAIN SECTION CONTAINER (Cards Grid) -->
+    <main class="facilities-container">
+        <!-- Keep your existing <div class="facilities-grid"> and facility cards right here -->
+
+
+        <div class="facilities-grid">
+            
+            <!-- Card 1: Modern Science Labs -->
+            <div class="facility-card">
+                <div class="facility-image-box">
+                    <img src="images/facility_sciencelab.jpg" alt="Science Laboratory">
+                </div>
+                <div class="facility-content">
+                    <h3>Advanced Science Laboratories</h3>
+                    <p>Equipped with modern chemistry, biology, and physics apparatus. Our lab tracks encourage students to run advanced empirical experiments under strict security baselines.</p>
+                </div>
+            </div>
+
+            <!-- Card 2: Digital Computing Hub -->
+            <div class="facility-card">
+                <div class="facility-image-box">
+                    <img src="images/facility_computinglab.jpg" alt="Computer Laboratory">
+                </div>
+                <div class="facility-content">
+                    <h3>Digital Innovation & Computing Labs</h3>
+                    <p>Featuring modern high-performance desktop terminals. Students utilize this space for computational workflows, office software training, and digital design electives.</p>
+                </div>
+            </div>
+
+            <!-- Card 3: Central Resource Library -->
+            <div class="facility-card">
+                <div class="facility-image-box">
+                    <img src="images/facility_library.jpg" alt="School Library">
+                </div>
+                <div class="facility-content">
+                    <h3>Central Research Library</h3>
+                    <p>A quiet media center containing an extensive catalogue of international textbooks, research materials, fiction, and open digital access terminals for global research.</p>
+                </div>
+            </div>
+
+            <!-- Card 4: Modern Smart Classrooms -->
+            <div class="facility-card">
+                <div class="facility-image-box">
+                    <img src="images/facility_smartclassroom.jpg" alt="Smart Classroom">
+                </div>
+                <div class="facility-content">
+                    <h3>Interactive Smart Classrooms</h3>
+                    <p>Every classroom incorporates bright multi-media projection systems, modern climate control systems, and ergonomic seating arrays to optimize learning concentration.</p>
+                </div>
+            </div>
+
+            <!-- Card 5: Athletics Complex -->
+            <div class="facility-card">
+                <div class="facility-image-box">
+                    <img src="images/facility_athletics.jpg" alt="Sports Court">
+                </div>
+                <div class="facility-content">
+                    <h3>Indoor & Outdoor Athletics Complex</h3>
+                    <p>Our expansive recreational zones feature multipurpose indoor basketball courts, professional outdoor football greens, and dedicated early-years safe play fields.</p>
+                </div>
+            </div>
+
+            <!-- Card 6: Fine Arts and Music Center -->
+            <div class="facility-card">
+                <div class="facility-image-box">
+                    <img src="images/facility_artstudio.jpg" alt="Art Studio">
+                </div>
+                <div class="facility-content">
+                    <h3>Creative Arts & Music Studios</h3>
+                    <p>A vibrant, open studio zone configured for painting, sculpture, and musical instrument practice. Includes specialized acoustic treatment zones for group rehearsals.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- ==========================================================================
+       6. UNIFORM GLOBAL FOOTER FRAMEWORK (SITE-WIDE ALIGNMENT FIXED)
+       ========================================================================== -->
+    <footer class="global-footer">
+        <div class="footer-grid">
+            
+            <!-- Column 1: Brand Info + Left-Aligned Tight Logo -->
+            <div class="footer-col">
+                <h4>Our School</h4>
+                <p>Providing premium international education options that inspire structural knowledge development, critical analytics, and strong citizenship paths.</p>
+                <div class="footer-logo-badge">
+                    <img src="images/logo-full-white.png" alt="The First International School Logo">
+                </div>
+            </div>
+
+            <!-- Column 2: Navigation Links -->
+            <div class="footer-col">
+                <h4>Quick Explorations</h4>
+                <ul class="footer-links">
+                    <li><a href="about-philosophy.html">Mission & Philosophy</a></li>
+                    <li><a href="about-admissions.html">Admissions Overview</a></li>
+                    <li><a href="facilities.html">Campus Showcases</a></li>
+                    <li><a href="contact.html">Contact Administrative Offices</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Contact Details + Local PNG Social Logos -->
+            <div class="footer-col">
+                <h4>Contact Details</h4>
+                <p>
+                    <strong>Admin Line: </strong>+95 9 755722446 | +95 9 785082418<br>
+                    <strong>Email Address: </strong>thefirstintlschool@gmail.com<br>
+                    <strong>Office Schedule: </strong>Mon - Fri | 8:30 AM - 4:00 PM<br>
+                </p>
+                <div class="footer-social-strip">
+                    <a href="https://www.facebook.com/profile.php?id=100092704806485" target="_blank"><img src="images/facebook.png" alt="Facebook Channel Link"></a>
+                    <a href="https://www.tiktok.com/@thefirstintlschool" target="_blank"><img src="images/tiktok.png" alt="TikTok Channel Link"></a>
+                    <a href="https://www.youtube.com/@TheFirstInternationalSchool" target="_blank"><img src="images/youtube.png" alt="YouTube Channel Link"></a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Absolute Bottom Copyright Ribbon Row -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 The First International School. All Rights Reserved. | <a href="https://www.facebook.com/oggyglu" target="_blank" style="color: var(--accent-gold, #f2c230); text-decoration: none;">@oggyglu</a></p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
